@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+neonmoon.db
+backend.log
+ops_alerts.log
